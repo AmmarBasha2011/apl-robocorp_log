@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة robocorp_log للغة APL
 
 مكتبة robocorp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `robocorp`.
